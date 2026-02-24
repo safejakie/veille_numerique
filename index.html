@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Veille Technologique</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="fond">
+
+    <nav class="barre">
+        <div class="conteneur">
+            <a class="logo" href="#">HISTOIRE<span>Tech</span></a>
+            <button class="bouton" data-bs-toggle="modal" data-bs-target="#menu">Concepts</button>
+        </div>
+    </nav>
+
+    <div class="espace">
+        <h1 class="titre">L'historique du Numérique</h1>
+
+        <div class="intro">
+            <p>Ce cite presente les innovations majeures qui ont façonné le monde numérique tel que nous le connaissons aujourd'hui. De la maîtrise des flux électriques aux intelligences artificielles complexes, chaque étape représente une révolution technologique dans la capacité de l'humanité à traiter, communiquer et générer de l'information.</p>
+            <p>Découvrez les pionniers, les contextes de création, et les impacts profonds de ces inventions qui ont transformé notre société et notre quotidien.</p>
+        </div>
+
+        <div class="axe">
+
+            <div id="elec" class="moment">
+                <div class="fiche">
+                    <img src="image/elec.jpg" alt="ampoule">
+                    <div class="info">
+                        <h2 class="nom">L'Électricité</h2>
+                        <p><strong>Definition :</strong> L'électricité est un phénomène physique lié au déplacement de particules chargées (électrons). Elle n'est pas une invention, mais une énergie maîtrisée grâce à plusieurs pionniers</p>
+                        <p><strong>Inventeurs :</strong> Alessandro Volta(le Créateur - 1800), Michael Faraday (le Convertisseur - 1831), Nikola Tesla (le Diffuseur - 1888).</p>
+                        <p><strong>Contexte :</strong> Besoin de remplacer les bougies et la vapeur par une énergie propre et transportable.</p>
+                        
+                        <p><strong>Impact :</strong> Éclairage des villes, naissance de l'industrie moderne et fin de la dépendance au cycle du soleil.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="ordi" class="moment">
+                <div class="fiche">
+                    <img src="image/ordi.jpg" alt="ordinateur">
+                    <div class="info">
+                        <h2 class="nom">L'Ordinateur (1945)</h2>
+                        <p><strong>Definition :</strong> Un ordinateur est une machine capable de traiter des données complexes à une vitesse fulgurante grâce à des signaux électriques (le code binaire : 0 ou 1)</p>
+                        <p><strong>Inventeurs :</strong> Alan Turing (Le Théoricien : la machine de Turing), John von Neumann (L'architecture de Von Neumann), Shockley, Bardeen et Brattain (Le transistor).</p>
+                        <p><strong>Contexte :</strong> 
+                            Urgence militaire de calculer plus vite que l'humain pour briser des codes secrets d'ou le creation du premier ordinateur qui pesait 30 tonnes,<strong>l'ENIAC</strong>
+                        </p>
+                        <p><strong>Impact :</strong> 
+                            Automatisation du travail, traitement massif de données et cerveau de toute l'économie actuelle.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="code" class="moment">
+                <div class="fiche">
+                    <img src="image/logiciel.jpg" alt="logiciel">
+                    <div class="info">
+                        <h2 class="nom">Le Logiciel</h2>
+                        <p><strong>Definition :</strong> Le logiciel(Software) est un ensemble d'instructions exécutables par un ordinateur pour effectuer des tâches spécifiques.</p>
+                        <p><strong>Inventeurs :</strong> Ada Lovelace (Premier programme informatique), Grace Hopper (Le compilateur), Bill Gates & Paul Allen(Microsoft).</p>
+                        <p><strong>Contexte :</strong> Passage d'une machine qui calcule à une machine qui "réfléchit" via des instructions écrites.</p>
+                        <p><strong>Impact :</strong> Le logiciel a permit de rendre l'ordinateur universel, permettant de créer Windows, les applications mobiles et les services numériques.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="web" class="moment">
+                <div class="fiche">
+                    <img src="image/internet.jpg" alt="Carte d'Internet">
+                    <div class="info">
+                        <h2 class="nom">Internet</h2>
+                        <p><strong>Definition :</strong> L'Internet est le réseau mondial qui permet aux ordinateurs de communiquer entre eux en partageant des données via un langage commun.</p>
+                        <p><strong>Inventeurs :</strong> Vinton Cerf & Bob Kahn ( TCP/IP), Tim Berners-Lee (World Wide Web :WWW), Ray Tomlinson (envoie du premier mail et utilisation d'arobase "@"")</p>
+                        <p><strong>Contexte :</strong> Besoin des chercheurs, puis du public, de partager des informations instantanément entre machines.</p>
+                        <p><strong>Impact :</strong> Suppression des frontières, accès mondial au savoir et naissance de la communication instantanée (e-mail, réseaux sociaux).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tel" class="moment">
+                <div class="fiche">
+                    <img src="image/smartphone.jpg" alt="Le premier smartphone">
+                    <div class="info">
+                        <h2 class="nom">Le Smartphone</h2>
+                        <p><strong>Definition :</strong> Un smartphone est un téléphone mobile qui intègre des fonctionnalités avancées d'ordinateur de poche, permettant l'accès à Internet, l'exécution d'applications et la communication multimédia.</p>
+                        <p><strong>Inventeurs :</strong> IBM Simon (1994 : premier prototype), Steve Jobs (2007 : Iphone), Andy Rubin (2008 : Android)</p>
+                        <p><strong>Contexte :</strong> Le besoin de rester connecté en permanence. On est passé du téléphone mobile simple (appels/SMS) à un ordinateur de poche ultra-puissant capable de tout faire grâce à la 3G/4G/5G.</p>
+                        <p><strong>Impact :</strong> Bouleversement total de la vie quotidienne. Le smartphone a remplacé l'appareil photo, le GPS, le baladeur et le portefeuille. Il a créé l'économie de l'instantanéité (Uber, Instagram, TikTok) et a rendu l'Internet accessible partout et à tout moment.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="ia" class="moment">
+                <div class="fiche">
+                    <img src="image/ia.jpg" alt="Schéma IA">
+                    <div class="info">
+                        <h2 class="nom">Intelligence Artificielle</h2>
+                        <p><strong>Definition :</strong> L'Intelligence Artificielle (IA) est la capacité d'une machine à imiter l'intelligence humaine pour accomplir des tâches complexes.</p>
+                        <p><strong>Inventeurs :</strong> Alan Turing(1950 : test logique), Geoffrey Hinton et Yann LeCun (Deep Learning).</p>
+                        <p><strong>Contexte :</strong> L'explosion des données (Big Data) et la puissance des GPU permettent de réactiver la recherche sur les réseaux de neurones. AlexNet, en 2012, démontre une capacité inédite à reconnaître des images, déclenchant le boom du Deep Learning.</p>
+                        <p><strong>Impact :</strong> Passage de l'informatique d'exécution à l'informatique de cognition. L'IA apprend, prédit, génère et crée, transformant des domaines comme la médecine, la création artistique et la prise de décision, ouvrant une nouvelle ère de collaboration homme-machine.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="super" class="moment">
+                <div class="fiche">
+                    <img src="image/im_1.jpg" alt="Superordinateur">
+                    <div class="info">
+                        <h2 class="nom">Super Ordinateur (1960-2000)</h2>
+                        <p><strong>Definition :</strong> Le super Ordinateur est une machine de calcul ultra-puissante conçue pour traiter des milliards d'opérations par seconde, là où un PC classique s'arrêterait.</p>
+                        <p><strong>Inventeurs :</strong> Seymour Cray (Cray Research), IBM.</p>
+                        <p><strong>Contexte :</strong> La course à la puissance de calcul pour la recherche scientifique, la météorologie, la cryptographie et la simulation nucléaire pousse au développement de machines toujours plus puissantes. Seymour Cray, considéré comme le "père du supercalculateur", crée le CDC 6600 (1964) puis les célèbres Cray-1 (1976).</p>
+                        <p><strong>Impact :</strong> Les super ordinateurs repoussent les limites du calcul intensif. Ils permettent de modéliser le climat, de simuler des réactions nucléaires, de décrypter des codes complexes et de faire avancer la recherche médicale (pliage de protéines). Ils préparent le terrain pour le calcul parallèle et les clusters de serveurs qui alimenteront plus tard le cloud computing et l'IA.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="modal fade" id="menu" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Sommaire</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="list-group">
+                        <a href="#elec" class="list-group-item list-group-item-action" data-bs-dismiss="modal">1. Électricité</a>
+                        <a href="#ordi" class="list-group-item list-group-item-action" data-bs-dismiss="modal">2. Ordinateur</a>
+                        <a href="#code" class="list-group-item list-group-item-action" data-bs-dismiss="modal">3. Logiciel</a>
+                        <a href="#web" class="list-group-item list-group-item-action" data-bs-dismiss="modal">4. Internet</a>
+                        <a href="#tel" class="list-group-item list-group-item-action" data-bs-dismiss="modal">5. Smartphone</a>
+                        <a href="#ia" class="list-group-item list-group-item-action" data-bs-dismiss="modal">6. Intelligence Artificielle</a>
+                        <a href="#super" class="list-group-item list-group-item-action" data-bs-dismiss="modal">7. Super Ordinateur</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="pied-page">
+        <div class="conteneur">
+            <div class="footer-info">
+                <p>&copy; 2026 <strong>HISTOIRE<span>Tech</span></strong> - Veille Technologique</p>
+                <p>Réalisé par Adoumangan</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
